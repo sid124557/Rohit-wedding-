@@ -236,6 +236,33 @@ footer .ornament{color:#E6CB94!important}
 .cover-photo-frame{background:#EAF2FB!important;border-color:#D9E7F5!important}
 .photo-caption{color:#D7E7F7!important}
 
+
+/* Buddhist temple sunset photo as a subtle full-page invitation backdrop */
+html{background:#15365E!important}
+body{background:transparent!important;position:relative;isolation:isolate}
+body::before{
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background-image:
+  linear-gradient(180deg,rgba(21,54,94,.60) 0%,rgba(14,39,68,.77) 52%,rgba(8,27,49,.88) 100%),
+  url("./temple-background.webp");
+ background-position:center center;background-size:cover;background-repeat:no-repeat;
+}
+main{background:transparent!important}
+.cover{background:rgba(21,54,94,.47)!important}
+section,section:nth-of-type(even){
+ background:rgba(21,54,94,.57)!important;
+ backdrop-filter:blur(1.5px);
+}
+section:nth-of-type(even){background:rgba(10,31,54,.60)!important}
+.paper,.event,.family,.calendar-card{
+ background:rgba(17,48,79,.91)!important;
+ border-color:rgba(190,216,240,.48)!important;
+}
+.paper:before{border-color:rgba(220,235,249,.25)!important}
+.venue{background:rgba(6,25,45,.78)!important}
+.topbar{background:rgba(10,34,59,.96)!important}
+footer{background:rgba(5,21,38,.93)!important}
+
 </style>
 </head>
 <body>
