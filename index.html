@@ -263,6 +263,49 @@ section:nth-of-type(even){background:rgba(10,31,54,.60)!important}
 .topbar{background:rgba(10,34,59,.96)!important}
 footer{background:rgba(5,21,38,.93)!important}
 
+
+/* Make the temple sunset photo a clearly visible full-page layer */
+html,body{background:#15365E!important}
+body::before{
+ background-image:
+  linear-gradient(180deg,rgba(5,24,46,.22) 0%,rgba(8,29,52,.28) 52%,rgba(5,20,38,.34) 100%),
+  url("./temple-background.webp")!important;
+ background-position:center top!important;
+ background-size:cover!important;
+ background-repeat:no-repeat!important;
+ opacity:1!important;
+}
+main{background:transparent!important}
+.cover{background:rgba(7,29,52,.16)!important}
+.cover-inner{
+ background:rgba(10,38,68,.62)!important;
+ border-color:rgba(206,226,246,.72)!important;
+ outline-color:rgba(206,226,246,.4)!important;
+ backdrop-filter:blur(2px)!important;
+}
+section,section:nth-of-type(even){
+ background:rgba(8,29,52,.12)!important;
+ backdrop-filter:none!important;
+}
+.paper,.event,.family,.calendar-card{
+ background:rgba(13,43,73,.68)!important;
+ border-color:rgba(205,225,245,.60)!important;
+ box-shadow:0 12px 30px rgba(0,0,0,.22)!important;
+ backdrop-filter:blur(2px)!important;
+}
+.paper:before{border-color:rgba(232,242,252,.32)!important}
+.venue{background:rgba(6,25,45,.32)!important}
+.topbar{background:rgba(8,30,53,.84)!important;backdrop-filter:blur(8px)!important}
+footer{background:rgba(5,21,38,.58)!important}
+.cover h1,.script,.names,.brand,.event h3,.family h3,.calendar-title,
+.venue .script,footer .script{
+ text-shadow:0 2px 12px rgba(0,0,0,.45)!important;
+}
+.intro,.cover-inner>p,.event p,.event small,.family p,.family small,.venue p,footer p{
+ text-shadow:0 1px 8px rgba(0,0,0,.38)!important;
+}
+.invite-img{box-shadow:0 14px 34px rgba(0,0,0,.42)!important}
+
 </style>
 </head>
 <body>
